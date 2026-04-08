@@ -1,6 +1,6 @@
 # Gestión de Instituto (SGI)
 
-¡Bienvenido a la documentación oficial del proyecto **SGI**!
+¡Bienvenido a la documentación del **SGI**!
 
 ---
 ## Índice de Navegación
