@@ -1,8 +1,7 @@
-### Arquitectura del proyecto
-
+# Arquitectura del proyecto
 Es una arquitectura modular, separando cada responsabilidad en varios archivos para que sea más fácil su entendimiento y su ampliación en un futuro si fuera necesario.
 
-**Estructura de archivos:**
+## **Estructura de archivos:**
 
 Gestión de un instituto
 * **main.py** - Programa principal.
@@ -14,23 +13,17 @@ Gestión de un instituto
     * `documentacion.md`
     * `arquitectura.md`
 
----
-
-### Detalles de los Módulos
-
+## Detalles de los Módulos
 #### **1.** main.py
 Es el núcleo del sistema. Se encarga de coordinar la ejecución, solicitar los datos al usuario y llamar a los demás módulos en el orden correcto.
-
 #### **2.** modelos.py
 Contiene la definición de las entidades del instituto. Aquí se encuentra la lógica de **Programación Orientada a Objetos (POO)** mediante el uso de clases para representar a Alumnos y Profesores.
-
 #### **3.** utilidades.py
 Centraliza la lógica de procesamiento. Incluye funciones críticas como la validación de correos electrónicos mediante **Regex**, el cálculo de medias académicas y los motores de búsqueda de datos.
-
 #### **4.** persistencia.py
 Gestiona la interacción con el almacenamiento externo. Se encarga de la lectura del archivo CSV de entrada y de la generación del archivo `salida.csv` con los resultados finales.
 
-### Conceptos Clave de Diseño
+## Conceptos Clave de Diseño
 
 #### **1. Herencia y Polimorfismo**
 Se crea una clase base **`Persona`** de la que heredan **`Alumno`** y **`Profesor`**. Esta estructura permite tratar a cualquier usuario de forma genérica, facilitando que funciones como la de búsqueda escalen sin necesidad de modificar el código principal al añadir nuevos roles.
