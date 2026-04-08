@@ -1,4 +1,4 @@
-# 🏫 Gestión de Instituto (SGI)
+# Gestión de Instituto (SGI)
 
 ¡Bienvenido a la documentación oficial del proyecto **SGI**!
 
