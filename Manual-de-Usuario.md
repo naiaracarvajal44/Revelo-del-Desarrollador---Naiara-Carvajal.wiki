@@ -1,4 +1,4 @@
-#Manual de Funcionamiento
+# Manual de Funcionamiento
 Este manual explica lo que sucede una vez el programa se inicia.
 
 ## 1. Búsqueda.
