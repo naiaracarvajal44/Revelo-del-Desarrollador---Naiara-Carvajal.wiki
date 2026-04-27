@@ -12,7 +12,7 @@
    python --version
    ```
 **3. Crear o mover el csv dentro de la misma carpeta del proyecto.**
-   Este proyecto contiene un archivo csv de prueba.
+> Este proyecto contiene un archivo csv de prueba.
    * `personas.csv`
 
 **4. Ejecución del programa desde el bash.**
