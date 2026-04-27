@@ -35,4 +35,4 @@ La integridad de los datos de las personas del archivo se asegura mediante **Exp
 El software es resiliente y está diseñado para gestionar fallos críticos sin interrumpir la ejecución:
 * **`FileNotFoundError`**: Gestión de rutas de archivos inexistentes.
 * **`ValueError`**: Control de datos numéricos (notas o salarios) corruptos o mal formateados.
-* **`PermissionError`**: Manejo de bloqueos en el archivo de salida (ej. si está abierto en Excel).
+* **`PermissionError`**: Manejo de bloqueos en el archivo de salida.
