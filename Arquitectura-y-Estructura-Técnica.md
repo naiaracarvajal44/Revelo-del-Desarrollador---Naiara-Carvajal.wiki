@@ -1,5 +1,5 @@
 # Arquitectura del proyecto
-Es una arquitectura modular, separando cada responsabilidad en varios archivos para que sea más fácil su entendimiento y su ampliación en un futuro si fuera necesario.
+Es una arquitectura modular, separando cada responsabilidad en varios archivos para que sea más fácil su entendimiento y su ampliación en un futuro si fuera necesario y se usó la herencia para poder escalar el programa en un futuro, por ejemplo si fuera necesario en un tiempo gestionarl el personal administrativo solo deberiamos crear una clase que herede de Persona sin romper el esquema que ya hay creado.
 
 ## **Estructura de archivos:**
 
