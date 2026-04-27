@@ -1,6 +1,6 @@
 # Manual de Funcionamiento
 Este manual explica lo que sucede una vez el programa se inicia.
-
+![alt](./img/diagrama_de_flujo)
 ## 1. Búsqueda.
 El programa empieza a buscar a las personas.
 * **Búsqueda  parcial:** Si por ejemplo buscaras 'Ana', el encontraría 'Ana López'
