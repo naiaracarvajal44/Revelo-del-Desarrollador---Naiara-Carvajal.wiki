@@ -7,6 +7,7 @@
    * `persistencia.py` (Archivo que gestiona los datos de los alumnos)
 
 **2. Configurar o instalar la versión necesaria de Python.**
+La versión necesaria es Python 3.9 o superior.
    ```bash
    python --version
    ```
