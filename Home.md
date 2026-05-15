@@ -4,11 +4,11 @@
 
 ---
 ## Índice de Navegación
-Para conocer a fondo el proyecto, explora las siguientes secciones:
+Para poder entender, instalar y usar este programa aquí tienes la guía:
 
-* [**Instalación y Uso**](Instalación-y-Uso): La guía para instalar y poder usar el programa.
-* [**Manual de Funcionamiento**](Manual-de-Usuario): Explicación de como funciona por dentro el programa.
+* [**Instalación y Uso**](Instalación-y-Uso): Esta página es la guía para la instalación y el uso del programa.
+* [**Manual de Funcionamiento**](Manual-de-Usuario): Explicación de como funciona el programa.
 * [**Arquitectura Técnica**](Arquitectura-y-Estructura-Técnica): Detalles sobre el diseño modular, herencia y gestión de excepciones.
 
 ## Objetivo del Proyecto
-Este sistema busca reducir el error humano en la gestión de centros educativos, automatizando tareas críticas como el cálculo de promedios académicos y la validación de identidades digitales de los empleados y estudiantes.
+Este sistema busca automatizar tareas críticas como el cálculo de promedios académicos y la validación de identidades de los empleados y estudiantes.
