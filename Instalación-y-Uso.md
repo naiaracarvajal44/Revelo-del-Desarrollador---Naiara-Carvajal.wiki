@@ -11,6 +11,8 @@
    ```bash
    python --version
    ```
+<img width="580" height="126" alt="image" src="https://github.com/user-attachments/assets/5832e675-234a-4e59-8d37-cc7d93eca08e" />
+
 **3. Crear o mover el csv dentro de la misma carpeta del proyecto.**
 > Este proyecto contiene un archivo csv de prueba.
    * `personas.csv`
