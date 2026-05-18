@@ -27,3 +27,5 @@
    * **Archivo principal:** En este caso escribiriamos main.py
    * **Ruta CSV:** Escribe el nombre del archivo (ej. `datos_personas.csv`).
    * **Nombre a buscar:** Escribe el nombre de la persona que deseas consultar.
+
+<img width="1163" height="363" alt="image" src="https://github.com/user-attachments/assets/71745b16-d46d-4b0b-8c21-80be8d6f60a9" />
