@@ -13,6 +13,8 @@ Gestión de un instituto
     * `documentacion.md`
     * `arquitectura.md`
 
+<img width="789" height="255" alt="image" src="https://github.com/user-attachments/assets/4478fa63-37e3-4eb4-93e7-73c836015dbf" />
+
 ## Detalles de los Módulos
 #### **1.** main.py
 Es el núcleo del sistema. Se encarga de coordinar la ejecución, solicitar los datos al usuario y llamar a los demás módulos en el orden correcto.
