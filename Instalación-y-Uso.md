@@ -15,12 +15,15 @@
 
 **3. Crear o mover el csv dentro de la misma carpeta del proyecto.**
 > Este proyecto contiene un archivo csv de prueba.
-   * `personas.csv`
+   * `datos_personas.csv`
 
 **4. Ejecución del programa desde el bash.**
    ```bash
-   python main.py
+   python main.py datos_personas.csv "Ana"
    ```
-   Durante la ejecución, el programa te solicitará:
+<img width="896" height="431" alt="image" src="https://github.com/user-attachments/assets/534c9e0e-aea3-41fd-911d-3dff2f53fd2c" />
+
+   En la línea de comandos tienes que poner:
+   * **Archivo principal:** En este caso escribiriamos main.py
    * **Ruta CSV:** Escribe el nombre del archivo (ej. `datos_personas.csv`).
    * **Nombre a buscar:** Escribe el nombre de la persona que deseas consultar.
